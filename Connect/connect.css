@@ -1,0 +1,84 @@
+/* General Page Style */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom, #fff4ec, #ffe9db);
+  color: #333;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.logo img {
+    padding-left: 50px;
+  height: 80px;
+  margin-right: 10px;
+}
+
+.lang-select {
+  font-size: 14px;
+  color: #666;
+}
+
+/* MAIN SECTION */
+.main-section {
+  text-align: center;
+  padding: 0px 10px;
+}
+
+.guru-img img {
+  height: 140px;
+  /* margin-bottom: 10px; */
+}
+
+.main-section h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* DEITIES GRID */
+.deities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.deity-card {
+  background: #fff9ef;
+  padding: 25px 20px;
+  border-radius: 16px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.deity-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 18px rgba(0,0,0,0.12);
+}
+
+.deity-card h2 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.deity-card p {
+  font-size: 15px;
+  color: #444;
+  line-height: 1.4;
+}

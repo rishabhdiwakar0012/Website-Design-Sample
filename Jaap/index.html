@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Digital Mandir – Jaap</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top bar -->
+  <header class="topbar">
+    <img src="logo.png" alt="DigitalMandir.in" class="logo"/>
+    <div class="lang">SITE LANGUAGE: ENGLISH ⌄</div>
+  </header>
+
+  <!-- Two-column layout (single screen) -->
+  <main class="screen">
+    <!-- LEFT SIDE -->
+    <section class="left">
+      <div id="counter" class="counter-pill">1 of 21</div>
+
+      <div class="mala-wrap">
+        <div id="mala" class="mala"></div>
+      </div>
+
+      <h1 class="mantra">ॐ हनुमते नमः</h1>
+
+      <div class="controls">
+        <button id="reset" class="ctrl-btn" aria-label="Reset">⟳</button>
+        <button id="sound" class="ctrl-btn" aria-label="Sound">🔊</button>
+      </div>
+    </section>
+
+    <!-- RIGHT SIDE -->
+    <section class="right">
+      <figure class="mandir">
+        <img src="one.png" alt="Mandir - Ganesh Ji"/>
+        <figcaption>मंदिर</figcaption>
+      </figure>
+
+      <button id="tapBtn" class="tap-btn" aria-label="Tap to count">
+        <img src="three.png" alt="Tap"/>
+      </button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
